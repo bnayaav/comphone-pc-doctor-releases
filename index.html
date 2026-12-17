@@ -101,6 +101,7 @@ h3{font:800 clamp(26px,3vw,34px)/1.1 Rubik,sans-serif;margin:0 0 20px;letter-spa
     <div class="btns">
       <a class="dl pri" href="https://github.com/bnayaav/comphone-pc-doctor-releases/releases/latest/download/ComPhone-PC-Doctor-Setup.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>PC Doctor<small>בדיקת מחשבים</small></span></a>
       <a class="dl" href="https://github.com/bnayaav/comphone-pc-doctor-releases/releases/download/android-latest/ComPhone-Android-Doctor-Setup.exe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Android Doctor<small>בדיקת טלפונים</small></span></a>
+      <a class="dl" href="#pc-lite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>PC Doctor Lite<small>בלי סיסמת מנהל</small></span></a>
     </div>
   </div>
   <div class="stack3">
@@ -131,7 +132,7 @@ h3{font:800 clamp(26px,3vw,34px)/1.1 Rubik,sans-serif;margin:0 0 20px;letter-spa
     <div class="copy"><code id="ps1">irm bnayaav.github.io/comphone-pc-doctor-releases/pc.txt | iex</code><button class="cbtn" type="button" data-copy="ps1">העתק פקודה</button></div>
     <p class="req" style="margin-top:10px"><b>PowerShell חסום?</b> לחץ Win+R, כתוב cmd ולחץ Enter, הדבק את השורה הזו ולחץ Enter. ההתקנה תבקש אישור או סיסמת מנהל.</p>
     <div class="copy"><code id="cmd1">curl -L -o "%TEMP%\pcd.exe" https://github.com/bnayaav/comphone-pc-doctor-releases/releases/latest/download/ComPhone-PC-Doctor-Setup.exe &amp;&amp; "%TEMP%\pcd.exe"</code><button class="cbtn" type="button" data-copy="cmd1">העתק פקודה</button></div>
-    <p class="req" style="margin-top:14px"><b>אין ללקוח סיסמת מנהל?</b> הגרסה המוגבלת רצה בלי התקנה ובלי הרשאות מנהל: ביצועים, עומס, פרטי חומרה, קריסות, מסך, מצלמה ושמע, דוח ללקוח וגיבוי קבצים. בלי טמפרטורות, סריקת וירוסים ודרייברים. כדי שלא תיחסם, מריצים אותה מ-cmd:</p>
+    <p class="req" id="pc-lite" style="margin-top:14px;scroll-margin-top:20px"><b>אין ללקוח סיסמת מנהל?</b> הגרסה המוגבלת רצה בלי התקנה ובלי הרשאות מנהל: ביצועים, עומס, פרטי חומרה, קריסות, מסך, מצלמה ושמע, דוח ללקוח וגיבוי קבצים. בלי טמפרטורות, סריקת וירוסים ודרייברים. כדי שלא תיחסם, מריצים אותה מ-cmd:</p>
     <div class="copy"><code id="lite1">curl -L -o "%TEMP%\pcd-lite.exe" https://github.com/bnayaav/comphone-pc-doctor-releases/releases/latest/download/ComPhone-PC-Doctor-Lite.exe &amp;&amp; "%TEMP%\pcd-lite.exe"</code><button class="cbtn" type="button" data-copy="lite1">העתק פקודה</button></div>
     <div class="copy"><code id="lite2">https://github.com/bnayaav/comphone-pc-doctor-releases/releases/latest/download/ComPhone-PC-Doctor-Lite.exe</code><button class="cbtn" type="button" data-copy="lite2">העתק קישור</button></div>
     <p class="req"><b>דרישות:</b> Windows 10 או 11 בגרסת 64 ביט. התוכנה רצה עם הרשאות מנהל ומתקינה דרייבר חיישנים חתום של מיקרוסופט.</p>
