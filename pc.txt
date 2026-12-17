@@ -1,4 +1,4 @@
-# ComPhone PC Doctor installer: irm bnayaav.github.io/comphone-pc-doctor-releases/pc.ps1 | iex
+# ComPhone PC Doctor installer: irm bnayaav.github.io/comphone-pc-doctor-releases/pc.txt | iex
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
